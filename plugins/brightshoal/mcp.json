@@ -3,7 +3,7 @@
   "mcpServers": {
     "brightshoal": {
       "type": "streamable-http",
-      "url": "https://api.brightshoal.si/mcp",
+      "url": "https://api.brightshoal.com/mcp",
       "extensions": { "com.openai": { "auth": { "type": "oauth" } } }
     }
   }

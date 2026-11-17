@@ -1,7 +1,7 @@
 {
   "name": "brightshoal",
   "description": "The official Brightshoal plugins.",
-  "owner": { "name": "Brightshoal", "email": "hello@brightshoal.si" },
+  "owner": { "name": "Brightshoal", "email": "hello@brightshoal.com" },
   "plugins": [
     {
       "name": "brightshoal",

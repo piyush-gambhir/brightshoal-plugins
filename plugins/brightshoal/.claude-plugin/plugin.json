@@ -4,10 +4,10 @@
   "description": "Brightshoal in your AI assistant: read your leads, conversations, assistants, analytics and Search work, and propose changes you approve in the Brightshoal console.",
   "author": {
     "name": "Brightshoal",
-    "email": "hello@brightshoal.si",
-    "url": "https://brightshoal.si"
+    "email": "hello@brightshoal.com",
+    "url": "https://brightshoal.com"
   },
-  "homepage": "https://brightshoal.si/developers#mcp",
+  "homepage": "https://brightshoal.com/developers#mcp",
   "repository": "https://github.com/piyush-gambhir/brightshoal-plugins",
   "license": "MIT",
   "keywords": [
@@ -18,5 +18,5 @@
     "geo",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://brightshoal.si/privacy"
+  "privacyPolicyUrl": "https://brightshoal.com/privacy"
 }

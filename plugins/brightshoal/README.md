@@ -1,6 +1,6 @@
 # Brightshoal plugins
 
-Connect your AI assistant to your [Brightshoal](https://brightshoal.si) account. The `brightshoal` plugin adds the Brightshoal MCP server (`https://api.brightshoal.si/mcp`) to Claude Code, Claude, Codex and ChatGPT, so you can ask about your leads, conversations, assistants, analytics and Search work in plain language.
+Connect your AI assistant to your [Brightshoal](https://brightshoal.com) account. The `brightshoal` plugin adds the Brightshoal MCP server (`https://api.brightshoal.com/mcp`) to Claude Code, Claude, Codex and ChatGPT, so you can ask about your leads, conversations, assistants, analytics and Search work in plain language.
 
 It contains the server connection and nothing else: no skills, commands, hooks or local code.
 
@@ -21,7 +21,7 @@ codex plugin marketplace add piyush-gambhir/brightshoal-plugins
 
 Then open `/plugins` in Codex and install **Brightshoal**.
 
-**Any other MCP client:** add `https://api.brightshoal.si/mcp` as a remote (streamable HTTP) MCP server.
+**Any other MCP client:** add `https://api.brightshoal.com/mcp` as a remote (streamable HTTP) MCP server.
 
 ## Signing in
 
@@ -35,4 +35,4 @@ The first time a tool runs, your client opens Brightshoal in the browser. Sign i
 
 ## Support
 
-hello@brightshoal.si · [Privacy](https://brightshoal.si/privacy) · [Terms](https://brightshoal.si/terms) · [Developers](https://brightshoal.si/developers)
+hello@brightshoal.com · [Privacy](https://brightshoal.com/privacy) · [Terms](https://brightshoal.com/terms) · [Developers](https://brightshoal.com/developers)
