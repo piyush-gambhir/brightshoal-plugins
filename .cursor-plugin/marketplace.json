@@ -1,0 +1,7 @@
+{
+  "name": "brightshoal",
+  "owner": { "name": "Brightshoal", "email": "hello@brightshoal.com" },
+  "plugins": [
+    { "name": "brightshoal", "source": "./plugins/brightshoal" }
+  ]
+}

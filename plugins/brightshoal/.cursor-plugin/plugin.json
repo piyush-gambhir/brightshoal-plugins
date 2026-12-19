@@ -1,0 +1,14 @@
+{
+  "name": "brightshoal",
+  "displayName": "Brightshoal",
+  "version": "0.1.0",
+  "description": "Review leads and conversations, explore Search and Google Analytics, and propose changes for approval in Brightshoal.",
+  "author": { "name": "Brightshoal", "email": "hello@brightshoal.com" },
+  "homepage": "https://brightshoal.com/developers#mcp",
+  "repository": "https://github.com/piyush-gambhir/brightshoal-plugins",
+  "license": "MIT",
+  "category": "Productivity",
+  "keywords": ["brightshoal", "leads", "analytics", "seo", "mcp"],
+  "logo": "assets/icon.png",
+  "mcpServers": "./.mcp.json"
+}
