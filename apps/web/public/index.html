@@ -16,40 +16,26 @@
       <div class="wrap">
         <nav aria-label="Main">
           <a href="#top" class="brand"
-            ><svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M12 22v-5" />
-              <path d="M15 8V2" />
-              <path
-                d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"
-              />
-              <path d="M9 8V2" /></svg
-            >Brightshoal Plugins</a
+            ><img
+              class="mark"
+              src="brands/brightshoal.png"
+              alt=""
+              width="24"
+              height="24"
+            />Brightshoal Plugins</a
           >
           <a href="#examples">Examples</a><a href="#setup">Setup</a>
           <a href="https://github.com/piyush-gambhir/brightshoal-plugins#readme"
             >Docs</a
           ><a href="https://github.com/piyush-gambhir/brightshoal-plugins"
-            >GitHub
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M7 7h10v10" />
-              <path d="M7 17 17 7" /></svg
-          ></a>
+            ><img
+              class="mark"
+              src="brands/github.png"
+              alt=""
+              width="24"
+              height="24"
+            />GitHub</a
+          >
         </nav>
         <div class="pitch">
           <div>
@@ -65,9 +51,8 @@
               >
                 <path d="m18 16 4-4-4-4" />
                 <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" />
-              </svg>
-              Open source</small
+                <path d="m14.5 4-5 16" /></svg
+              >Assistant integrations · Open source</small
             >
             <h1>Ask about your leads in chat</h1>
             <p>
@@ -106,46 +91,182 @@
               ></a>
             </div>
           </div>
-          <div class="art">
-            <div class="tile">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 22v-5" />
-                <path d="M15 8V2" />
-                <path
-                  d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"
-                />
-                <path d="M9 8V2" />
-              </svg>
-            </div>
-            <div class="badge">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 6 9 17l-5-5" /></svg
-              >Claude
+          <div
+            role="group"
+            class="showcase chat"
+            aria-label="Interactive preview"
+          >
+            <div class="surface">
+              <div class="chrome">
+                <img
+                  class="mark"
+                  src="brands/brightshoal.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                /><strong>Brightshoal Plugins</strong><small>Sample</small>
+              </div>
+              <div class="stage" aria-live="polite">
+                <div class="scene">
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+                      />
+                    </svg>
+                    Lead activity</small
+                  ><b>Which leads arrived this week?</b
+                  ><code
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+                      />
+                      <path d="M20.7 3.3 9.34 14.66" /></svg
+                    >Group by source</code
+                  >
+                </div>
+                <div class="scene" hidden>
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+                      />
+                    </svg>
+                    Conversations</small
+                  ><b>Which calls need a follow-up?</b
+                  ><code
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+                      />
+                      <path d="M20.7 3.3 9.34 14.66" /></svg
+                    >Show the most recent first</code
+                  >
+                </div>
+                <div class="scene" hidden>
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+                      />
+                    </svg>
+                    Analytics</small
+                  ><b>Compare this week with last week.</b
+                  ><code
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+                      />
+                      <path d="M20.7 3.3 9.34 14.66" /></svg
+                    >Break down by assistant</code
+                  >
+                </div>
+              </div>
+              <div class="switch" role="group" aria-label="Preview options">
+                <button aria-pressed="true">Leads</button
+                ><button aria-pressed="false">Calls</button
+                ><button aria-pressed="false">Reports</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
+      <div class="partners">
+        <span
+          ><img
+            class="mark"
+            src="brands/brightshoal.png"
+            alt=""
+            width="24"
+            height="24"
+          />Brightshoal</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/claude.png"
+            alt=""
+            width="24"
+            height="24"
+          />Claude</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/openai.png"
+            alt=""
+            width="24"
+            height="24"
+          />OpenAI</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/cursor.png"
+            alt=""
+            width="24"
+            height="24"
+          />Cursor</span
+        >
+      </div>
     </header>
     <main class="wrap">
+      <div class="story">
+        <h2>Start with a question about your pipeline</h2>
+        <p>
+          Pick a sample prompt to use after connecting your account. The plugin
+          provides a remote MCP connection and the assistant discovers available
+          tools at sign-in.
+        </p>
+      </div>
       <section id="examples">
         <div>
-          <h2>How it works</h2>
+          <h2>Walkthrough</h2>
           <div class="choices" role="group" aria-label="Examples">
             <button aria-controls="panel-0" aria-pressed="true">Claude</button
             ><button aria-controls="panel-1" aria-pressed="false">Codex</button
@@ -174,9 +295,9 @@
         <div>
           <h2>Get started</h2>
           <p>
-            Run these commands in Claude Code. For Codex, add the marketplace
-            with the command above in the Codex example, then install
-            Brightshoal from /plugins.
+            Run these commands in Claude Code. For Codex, use the marketplace
+            command in the Codex example, then install Brightshoal from
+            /plugins.
           </p>
         </div>
         <div class="install">
@@ -200,26 +321,111 @@ claude plugin install brightshoal@brightshoal</code></pre>
           </button>
         </div>
       </section>
+      <section class="notes">
+        <div>
+          <h2>Common questions</h2>
+          <a href="https://github.com/piyush-gambhir/brightshoal-plugins#readme"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5v16" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+              />
+            </svg>
+            Project guide
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              Where do I sign in?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Install the plugin in your assistant and complete the Brightshoal
+              sign-in when prompted. Choose the account whose data you want to
+              use.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What gets installed locally?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              The plugin contains server connection metadata. The available
+              actions are supplied by the remote MCP service.
+            </p>
+          </details>
+          <details>
+            <summary>
+              How do I check the connection?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Open your client’s MCP settings and check that Brightshoal is
+              connected. Ask for a small read-only summary before using a more
+              complex prompt.
+            </p>
+          </details>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="wrap">
         <a href="#top" class="brand"
-          ><svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M12 22v-5" />
-            <path d="M15 8V2" />
-            <path
-              d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"
-            />
-            <path d="M9 8V2" /></svg
-          >Brightshoal Plugins</a
+          ><img
+            class="mark"
+            src="brands/brightshoal.png"
+            alt=""
+            width="24"
+            height="24"
+          />Brightshoal Plugins</a
         ><a href="https://github.com/piyush-gambhir/brightshoal-plugins#readme"
           >Documentation</a
         ><a href="https://github.com/piyush-gambhir/brightshoal-plugins/issues"
@@ -236,6 +442,10 @@ claude plugin install brightshoal@brightshoal</code></pre>
             <path d="M7 7h10v10" />
             <path d="M7 17 17 7" /></svg
         ></a>
+      </div>
+      <div class="credit">
+        Independent project. Product names and logos belong to their respective
+        owners. <a href="brands/sources.md">Logo sources</a>
       </div>
     </footer>
   </body>
