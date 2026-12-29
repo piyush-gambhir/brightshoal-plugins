@@ -1,7 +1,7 @@
 {
   "name": "brightshoal",
-  "version": "0.1.0",
-  "description": "Brightshoal in your AI assistant: read your leads, conversations, assistants, analytics and Search work, and propose changes you approve in the Brightshoal console.",
+  "version": "0.2.0",
+  "description": "Review leads, conversations, bookings, campaigns and search performance in Brightshoal. Propose changes for approval in the Brightshoal console.",
   "author": {
     "name": "Brightshoal",
     "email": "hello@brightshoal.com",
