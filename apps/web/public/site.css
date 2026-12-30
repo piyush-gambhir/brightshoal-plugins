@@ -86,23 +86,8 @@ nav .brand {
   letter-spacing: -0.04em;
   padding: 0;
 }
-.brand svg {
-  color: var(--tone);
-  width: 25px;
-  height: 25px;
-}
 nav a:last-child {
   background: #ffffff15;
-}
-.pitch {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 4%;
-  padding: clamp(64px, 7vw, 110px) 0;
-}
-.pitch p {
-  max-width: 43ch;
 }
 small {
   display: flex;
@@ -234,17 +219,9 @@ button:focus-visible {
   outline-offset: 3px;
 }
 @media (max-width: 850px) {
-  .pitch,
   main section {
     grid-template-columns: 100%;
     gap: 28px;
-  }
-  .pitch {
-    padding: 50px 0 30px;
-    text-align: center;
-  }
-  .pitch p {
-    margin: auto;
   }
   h1 {
     font-size: clamp(44px, 9vw, 70px);
@@ -274,12 +251,6 @@ button:focus-visible {
   nav .brand {
     font-size: clamp(13px, 3.6vw, 16px);
     gap: 5px;
-  }
-  nav a:not(:first-child, :last-child) {
-    display: none;
-  }
-  nav .brand svg {
-    width: 19px;
   }
   .actions {
     font-size: 15px;
@@ -340,11 +311,6 @@ button:focus-visible {
       translate: 0 15px;
     }
   }
-  @keyframes float {
-    to {
-      translate: 0 -10px;
-    }
-  }
 }
 
 pre {
@@ -376,14 +342,8 @@ nav a:last-child .mark {
 .pitch h1 {
   overflow-wrap: anywhere;
 }
-.pitch {
-  padding: clamp(54px, 6.7vw, 106px) 0;
-}
 .pitch > div:first-child {
   min-width: 0;
-}
-.pitch small {
-  font-weight: 600;
 }
 .showcase {
   position: relative;
@@ -428,13 +388,7 @@ nav a:last-child .mark {
   line-height: 1.1;
   letter-spacing: -0.03em;
 }
-.chrome > svg {
-  color: var(--tone);
-  width: 22px;
-  height: 22px;
-}
-.chrome small,
-.scene small span {
+.chrome small {
   margin-left: auto;
   padding: 6px 10px;
   background: #ffffff13;
@@ -479,10 +433,6 @@ nav a:last-child .mark {
   white-space: pre-wrap;
   min-width: 0;
 }
-.scene code em {
-  color: var(--tone);
-  font-style: normal;
-}
 .chat code {
   background: #ffffff0c;
   color: var(--tone);
@@ -514,13 +464,6 @@ nav a:last-child .mark {
 .switch button[aria-pressed="true"] {
   background: var(--tone);
   color: #15151a;
-}
-.surface output {
-  display: block;
-  font-size: 14px;
-  font-weight: 500;
-  padding: 10px;
-  color: var(--tone);
 }
 .partners {
   gap: clamp(20px, 4vw, 56px);
@@ -620,9 +563,6 @@ main section {
   .scene {
     min-height: 186px;
   }
-  .pitch {
-    padding: 42px 0 24px;
-  }
   .story,
   main section {
     grid-template-columns: 100%;
@@ -669,18 +609,13 @@ main section {
   }
 }
 
-.notes summary::-webkit-details-marker {
-  display: none;
-}
-
 .menu-toggle {
   display: none;
 }
 nav a:hover {
   background: #ffffff14;
 }
-.notes summary:focus-visible,
-.entries summary:focus-visible {
+.notes summary:focus-visible {
   outline: 3px solid #3874f8;
   outline-offset: -4px;
   border-radius: 12px;
@@ -770,9 +705,6 @@ nav a:hover {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
   nav a,
   .menu-toggle path,
   .choices button,

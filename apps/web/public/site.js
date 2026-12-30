@@ -1,14 +1,4 @@
 /* global document, window, navigator, clearTimeout, setTimeout */
-const choices = document.querySelectorAll(".choices button");
-for (const button of choices) {
-  button.addEventListener("click", () => {
-    for (const choice of choices) {
-      choice.setAttribute("aria-pressed", String(choice === button));
-      document.getElementById(choice.getAttribute("aria-controls")).hidden =
-        choice !== button;
-    }
-  });
-}
 const copy = document.querySelector(".copy");
 let timer;
 copy.addEventListener("click", async () => {
@@ -33,17 +23,6 @@ copy.addEventListener("click", async () => {
     status.textContent = "Copy";
   }, 2100);
 });
-
-const options = document.querySelectorAll(".switch button");
-const scenes = document.querySelectorAll(".scene");
-options.forEach((option, index) =>
-  option.addEventListener("click", () => {
-    options.forEach((item, i) => {
-      item.setAttribute("aria-pressed", String(i === index));
-      scenes[i].hidden = i !== index;
-    });
-  }),
-);
 
 // Keep the same links and focus order at every breakpoint.
 const navigation = document.querySelector("header nav");
@@ -80,6 +59,15 @@ window
   .addEventListener("change", () => expandMenu(false));
 for (const group of document.querySelectorAll(".choices, .switch")) {
   const buttons = [...group.querySelectorAll("button")];
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      for (const choice of buttons) {
+        choice.setAttribute("aria-pressed", String(choice === button));
+        document.getElementById(choice.getAttribute("aria-controls")).hidden =
+          choice !== button;
+      }
+    });
+  }
   group.addEventListener("keydown", (event) => {
     const i = buttons.indexOf(event.target);
     if (i < 0) return;
