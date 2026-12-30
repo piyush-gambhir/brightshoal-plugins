@@ -1,8 +1,8 @@
 # Brightshoal plugins
 
-Connect your AI assistant to your [Brightshoal](https://brightshoal.com) account. The `brightshoal` plugin adds the Brightshoal MCP server (`https://api.brightshoal.com/mcp`) to Claude Code, Claude, Codex, ChatGPT, Grok Bot and Cursor, so you can ask about your leads, conversations, assistants, analytics and Search work in plain language.
+Use your Brightshoal account to triage leads, investigate a traffic drop, review bookings or plan social posts. Start with a specific question such as “Which enquiries need follow-up?” or “Which landing pages lost search traffic last week?”
 
-It contains the server connection and nothing else: no skills, commands, hooks or local code.
+Brightshoal connects to `https://api.brightshoal.com/mcp`. Compatible hosts can discover relevant workflows and fetch instructions and references on demand. The plugin also includes portable Markdown skills for clients that load them from disk. Use one installation per client to avoid duplicate workflows. Packaged skills are visible locally even if the connection lacks a required tool. The server checks access on every request.
 
 ## Install
 
@@ -31,6 +31,10 @@ To try the connection directly in Cursor, add the `brightshoal` entry below to t
 { "mcpServers": { "brightshoal": { "url": "https://api.brightshoal.com/mcp" } } }
 ```
 
+**ChatGPT and Perplexity**
+
+Where plugin imports are enabled, select the Agent Plugins ZIP from the release. Authenticate with Brightshoal. If imports are unavailable, use a supported remote connector. Availability depends on your plan and workspace policy.
+
 **Other MCP clients**
 
 Add `https://api.brightshoal.com/mcp` as a remote (streamable HTTP) MCP server.
@@ -43,7 +47,8 @@ The first time a tool runs, your client opens Brightshoal in the browser. Sign i
 
 - **Read** with your own role: leads, conversations, assistants, knowledge, bookings, chat analytics, Google Analytics, outreach statistics, Business Profiles and Search (sites, findings, drafts, AI answer visibility and To do items).
 - **Propose changes**, such as editing an assistant draft or updating a lead. A change never runs on its own: it opens a review in your Brightshoal console and runs only after you approve it there.
-- Keys, users, payments and outbound sending are not available through the plugin.
+- Authorized admins can request social publication or scheduling after console review. A map refresh can spend paid checks. Some provider reads use quota or incur charges. Check the action, destination and cost before proceeding.
+- Direct messages, credential management, payments and membership administration are excluded.
 
 ## Verify a connection
 
@@ -61,3 +66,7 @@ The product site lives in [`apps/web`](apps/web). From the repository root, run
 `make web-dev` for a local preview on port 3000 (Python 3 and npm), or
 `make web-check` to check the scripts and links and build the static site in
 `apps/web/.output` with Node.js. The website has no runtime dependencies.
+
+## Distribution
+
+See the [publisher guide](MARKETPLACES.md) for portable and OpenAI ZIPs, skill synchronization and review scenarios.
