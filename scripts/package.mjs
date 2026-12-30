@@ -10,6 +10,13 @@ const manifest = JSON.parse(read("plugin.json"));
 const openai = manifest.extensions["com.openai"];
 const auth = JSON.parse(read("mcp.json")).mcpServers.brightshoal;
 const endpoint = JSON.parse(read(".mcp.json")).mcpServers.brightshoal.url;
+const cursor = JSON.parse(read(".cursor-plugin/plugin.json"));
+const desktop = JSON.parse(read(cursor.mcpServers)).mcpServers.brightshoal;
+assert.deepEqual(desktop, {
+  type: "http",
+  url: endpoint,
+  auth: { CLIENT_ID: "https://cursor.com/oauth/mcp-client.json" },
+});
 assert.equal(auth.url, endpoint);
 assert.equal(endpoint, "https://api.brightshoal.com/mcp");
 const extensions = JSON.parse(readFileSync("scripts/openai-auth.json", "utf8"));

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "brightshoal": {
+      "type": "http",
+      "url": "https://api.brightshoal.com/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json"
+      }
+    }
+  }
+}
