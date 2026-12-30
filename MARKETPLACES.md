@@ -26,9 +26,9 @@ Connect a Brightshoal account to review leads, discover unanswered customer ques
 ## Submission order
 
 1. In the [Claude directory](https://claude.ai/directory/manage), submit the MCP connector first. Verify the publisher organization, tool classifications, URL, OAuth flow, support contact and permanent slug. Submit the plugin from `piyush-gambhir/brightshoal-plugins` at `plugins/brightshoal` in that same organization. Validate the release commit in the portal, pair both listings and use manual publishing.
-2. For [ChatGPT and Codex](https://platform.openai.com/plugins), use `dist/brightshoal-openai-0.2.1.zip`. This variant adds the required OpenAI OAuth extension on the server entry. Verify developer identity and domain, authorize the test account and inspect tool scans and imported review cases. Enter reviewer access and a private walkthrough link in the dashboard.
+2. For [ChatGPT and Codex](https://platform.openai.com/plugins), use `dist/brightshoal-openai-0.2.2.zip`. This variant adds the required OpenAI OAuth extension on the server entry. Verify developer identity and domain, authorize the test account and inspect tool scans and imported review cases. Enter reviewer access and a private walkthrough link in the dashboard.
 3. For [Grok Bot and Cursor](https://grok.com/marketplace/submit-a-plugin), use the public repository and both distribution targets. Use the [logo URL](https://raw.githubusercontent.com/piyush-gambhir/brightshoal-plugins/main/plugins/brightshoal/assets/icon.png). Confirm each app works before attesting. Check Grok availability separately.
-4. For Perplexity Computer, test the portable Agent Plugins import with `dist/brightshoal-portable-0.2.1.zip`. Confirm a public publisher route with Perplexity before claiming a directory listing.
+4. For Perplexity Computer, test the portable Agent Plugins import with `dist/brightshoal-portable-0.2.2.zip`. Confirm a public publisher route with Perplexity before claiming a directory listing.
 
 ## Reviewer setup and walkthrough
 

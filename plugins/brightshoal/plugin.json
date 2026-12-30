@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brightshoal",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Review leads, conversations, bookings, campaigns and search performance in Brightshoal. Propose changes for approval in the Brightshoal console.",
   "author": {
     "name": "Brightshoal",
@@ -24,7 +24,7 @@
       "interface": {
         "displayName": "Brightshoal",
         "shortDescription": "Leads, analytics and SEO",
-        "longDescription": "Review leads, conversations, bookings, campaigns and search performance in Brightshoal. Connect a Brightshoal account and choose a workspace or assigned business. Available workflows depend on your products, role and permissions. Review proposed changes in Brightshoal before they run. The plugin cannot send direct messages or manage credentials.",
+        "longDescription": "Review leads, conversations, bookings, campaigns and search performance in Brightshoal. Sign in once to access eligible businesses with your existing roles and project restrictions. Available workflows depend on your products, role and permissions. Review proposed changes in Brightshoal before they run. The plugin cannot send direct messages or manage credentials.",
         "developerName": "Brightshoal",
         "category": "Productivity",
         "websiteURL": "https://brightshoal.com/developers#mcp",
@@ -96,7 +96,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Connect one assigned business with Limited access. Review campaign copy, check social posts and find media within your permissions."
+        "release_notes": "Connect eligible businesses in one sign-in. Limited reviewers stay within their assigned project. Review campaign copy, check social posts and find media within your permissions."
       }
     }
   }

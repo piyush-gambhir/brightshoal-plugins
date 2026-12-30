@@ -28,7 +28,17 @@ Both clients share the plugin in `plugins/brightshoal/.cursor-plugin/plugin.json
 To try the connection directly in Cursor, add the `brightshoal` entry below to the existing configuration in `~/.cursor/mcp.json` if you have not installed the plugin.
 
 ```json
-{ "mcpServers": { "brightshoal": { "url": "https://api.brightshoal.com/mcp" } } }
+{
+  "mcpServers": {
+    "brightshoal": {
+      "type": "http",
+      "url": "https://api.brightshoal.com/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json"
+      }
+    }
+  }
+}
 ```
 
 **ChatGPT and Perplexity**
@@ -41,7 +51,7 @@ Add `https://api.brightshoal.com/mcp` as a remote (streamable HTTP) MCP server.
 
 ## Signing in
 
-The first time a tool runs, your client opens Brightshoal in the browser. Sign in, choose the organization, and untick any permission you do not want the client to have. Disconnect it any time under **Settings > Account > MCP connections** in the console.
+The first time a tool runs, your client opens Brightshoal in the browser. Sign in and review the requested permissions. Account access covers current and future eligible memberships. Use `list_organizations` when available, then pass the intended `org_id` to each business tool. Platform staff privileges do not add memberships. Disconnect it any time under **Settings > Account > MCP connections** in the console.
 
 ## What it can do
 
